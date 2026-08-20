@@ -554,6 +554,10 @@ If the recommendation request fails, the UI displays an error message instead of
 
 [Watch the Demo](https://drive.google.com/file/d/1egtK4eGZVQjttunh_dRSfunGm6ICZ9UP/view?usp=drive_link)
 
+## Hosted Demo
+
+https://smart-job-recommendation.onrender.com
+
 
 ## Assignment Requirements
 
